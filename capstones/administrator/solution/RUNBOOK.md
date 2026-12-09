@@ -172,7 +172,7 @@ The workbench's `Kuestenlogik.Bowire` ActivitySource emits spans for every Invok
 1. Open `https://bowire.team.example/`, log in.
 2. Click on any discovered method in Discover, fill the form, Invoke.
 3. Open Grafana → Explore → Tempo. Query `{service.name="bowire"}`.
-4. Click the most recent trace. The root span is the HTTP request to `/api/invoke`; the child spans are Bowire's protocol-plugin work.
+4. Click the most recent trace. The root span is the HTTP request to `/api/v1/invoke`, the REST form of the `Invoke` rpc of `bowire.invoke.v1` (a streaming method goes to `/api/v1/invoke:stream`); the child spans are Bowire's protocol-plugin work.
 
 ### Drive a metric deliberately
 
